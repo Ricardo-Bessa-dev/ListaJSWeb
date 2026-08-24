@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Questão 35</title>
+</head>
+<body>
+    <script>
+        // 35. Faça um programa que leia três números e informe qual é o maior e qual é o menor.
+
+        let n1 = parseFloat(prompt("Digite o primeiro número:"));
+        let n2 = parseFloat(prompt("Digite o segundo número:"));
+        let n3 = parseFloat(prompt("Digite o terceiro número:"));
+        let maior = n1;
+        let menor = n1;
+
+        if(n2 > maior){
+            maior = n2;
+        }
+        if(n3 > maior){
+            maior = n3;
+        }
+        if(n2 < menor){
+            menor = n2;
+        }
+        if(n3 < menor){
+            menor = n3;
+        }
+
+        console.log("O maior número é: " + maior);
+        console.log("O menor número é: " + menor);
+
+    </script>
+    
+</body>
+</html>

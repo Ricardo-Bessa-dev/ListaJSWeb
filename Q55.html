@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Questão 55</title>
+</head>
+<body>
+    <script>
+        // 55. Escreva um programa que solicite ao usuário um número N e diga se o mesmo é primo ou não.
+
+        let n = parseInt(prompt("Digite um número N:"));
+        let primo = true;
+
+        if(n < 2){
+            primo = false;
+        }
+        for(let i = 2; i < n; i++){
+            if(n % i === 0){
+                primo = false;
+                break;
+            }
+        }
+
+        if(primo){
+            console.log(n + " é primo.");
+        } else{
+            console.log(n + " não é primo.");
+        }
+        
+    </script>
+</body>
+</html>
